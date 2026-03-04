@@ -1,0 +1,41 @@
+[package]
+name = "nodus-engine"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "nodus_engine"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+walkdir = "2"
+ignore = "0.4"
+blake3 = { workspace = true }
+time = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+futures = { workspace = true }
+log = { workspace = true }
+uuid = { workspace = true }
+
+nodus-db = { path = "../db" }
+nodus-logging = { path = "../logging" }
+nodus-crypto = { path = "../crypto" }
+nodus_protocols = { package = "nodus-protocols", path = "../protocols" }
+
+sqlx = { workspace = true }
+tempfile = { workspace = true }
+criterion = "0.5"
+
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "transfer_bench"
+harness = false

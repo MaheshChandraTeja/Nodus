@@ -1,0 +1,25 @@
+{
+  "extends": "@tsconfig/svelte/tsconfig.json",
+  "compilerOptions": {
+    "target": "es2020",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "allowJs": false,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "baseUrl": ".",
+    "paths": {"@/*": ["src/*"]},
+    "types": ["svelte", "vite/client"]
+  },
+  "include": [
+    "src/**/*",
+    "svelte.config.*",
+    "vite.config.*"
+  ],
+  "exclude": ["node_modules", "dist", ".svelte-kit", "build"]
+}

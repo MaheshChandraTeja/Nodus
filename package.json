@@ -1,0 +1,77 @@
+{
+  "name": "nodus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nodus — secure, fast, fail-safe file sync (Tauri + Svelte + Bulma + SurrealDB + Lucide).",
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=20.10.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --strictPort --port 4173",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "e2e": "playwright test -c tests/e2e/playwright.config.ts",
+    "e2e:ui": "E2E_BASE_URL=http://127.0.0.1:5173 playwright test -c tests/e2e/playwright.config.ts --ui",
+    "e2e:start": "vite dev --host 127.0.0.1 --port 5173",
+    "test:e2e": "concurrently -k -s first \"pnpm e2e:start\" \"wait-on http://127.0.0.1:5173 && pnpm e2e\"",
+    "win:portable": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/windows/build-portable.ps1",
+    "win:msi": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/windows/build-msi.ps1"
+  },
+  "dependencies": {
+    "@tauri-apps/plugin-dialog": "^2.4.0",
+    "@tauri-apps/plugin-fs": "^2.4.2",
+    "@tauri-apps/plugin-os": "^2.3.1",
+    "bulma": "^1.0.4",
+    "eventemitter3": "^5.0.1",
+    "idb-keyval": "^6.2.1",
+    "ky": "^1.2.4",
+    "lucide-svelte": "^0.468.0",
+    "svelte": "^4.2.0",
+    "svelte-forms-lib": "^2.0.1",
+    "svelte-i18n": "^4.0.0",
+    "svelte-motion": "^0.12.0",
+    "svelte-routing": "^2.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.2",
+    "@sveltejs/adapter-auto": "^6.1.0",
+    "@sveltejs/vite-plugin-svelte": "^3.1.0",
+    "@tauri-apps/api": "^2.8.0",
+    "@tauri-apps/cli": "^2.8.3",
+    "@tsconfig/svelte": "^5.0.5",
+    "@types/node": "^22.0.0",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.1",
+    "postcss": "^8.5.6",
+    "postcss-import": "^16.1.0",
+    "postcss-load-config": "^5.1.0",
+    "postcss-nesting": "^12.1.5",
+    "postcss-preset-env": "^10.0.0",
+    "sass-embedded": "^1.91.0",
+    "svelte-check": "^3.8.6",
+    "svelte-preprocess": "^5.1.4",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2",
+    "wait-on": "^7.2.0"
+  },
+  "browserslist": {
+    "production": [
+      "last 2 Chrome versions",
+      "last 2 Firefox versions",
+      "last 2 Edge versions",
+      "Safari >= 13"
+    ],
+    "development": [
+      "last 1 Chrome version",
+      "last 1 Firefox version",
+      "last 1 Edge version"
+    ]
+  }
+}

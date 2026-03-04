@@ -1,0 +1,110 @@
+# Operating system files
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.Spotlight-V100/
+.Trashes/
+
+# Editor and IDE files
+.idea/
+*.iml
+*.suo
+*.user
+*.userossc
+*.sln.docstates
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Node and package manager artifacts
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Environment and local machine config
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+
+# Logs and diagnostics
+*.log
+logs/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Frontend build output and caches
+dist/
+build/
+coverage/
+.nyc_output/
+.svelte-kit/
+.vite/
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# Playwright output
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Rust and Tauri artifacts
+target/
+src-tauri/target/
+**/*.rs.bk
+src-tauri/gen/android/.cxx/
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/build/
+src-tauri/gen/android/app/build/
+src-tauri/binaries/
+src-tauri/bundle/
+src-tauri/.cargo/registry/
+src-tauri/.cargo/git/
+
+# Local runtime data created by Nodus
+Nodus/
+nodus.sqlite
+nodus.kv
+audit.db
+receipts/
+*.ndc
+
+# Docker integration data mounts
+docker/ftp-data/
+docker/sftp-data/
+docker/minio-data/
+docker/gcs-data/
+docker/azurite-data/
+
+# Archives and export artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Temporary files
+*.tmp
+*.temp
+*.bak

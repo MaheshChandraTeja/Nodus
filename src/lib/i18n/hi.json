@@ -1,0 +1,450 @@
+{
+  "app": {
+    "name": "Nodus",
+    "search_placeholder": "जॉब्स, एंडपॉइंट्स, रसीदें खोजें…",
+    "tauri_required": "यह ऐप डेस्कटॉप क्लाइंट (Tauri) में चलनी चाहिए।",
+    "not_found_title": "पेज नहीं मिला",
+    "not_found_body": "जिस पेज की आप तलाश कर रहे हैं वह मौजूद नहीं है।",
+    "back_to_dashboard": "डैशबोर्ड पर वापस जाएँ"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "endpoints": "एंडपॉइंट्स",
+    "jobs": "जॉब्स",
+    "policies": "नीतियाँ",
+    "scan": "स्कैन",
+    "runs": "रन्स",
+    "capsules": "कैप्सूल",
+    "logs": "लॉग्स",
+    "settings": "सेटिंग्स"
+  },
+  "nav_group": {
+    "operations": "ऑपरेशन्स",
+    "observability": "निरीक्षण",
+    "admin": "प्रशासन"
+  },
+  "actions": {
+    "new_job": "नई जॉब",
+    "add_endpoint": "एंडपॉइंट जोड़ें",
+    "create_job": "जॉब बनाएँ",
+    "run": "चलाएँ",
+    "edit": "संपादित करें",
+    "delete": "हटाएँ",
+    "confirm": "पुष्टि करें",
+    "cancel": "रद्द करें",
+    "close": "बंद करें",
+    "next": "अगला",
+    "back": "पीछे",
+    "save": "सहेजें",
+    "saving": "सहेजा जा रहा है…",
+    "refresh": "रीफ़्रेश करें",
+    "search": "खोजें",
+    "sync": "सिंक करें",
+    "export": "निर्यात करें",
+    "export_all": "सब निर्यात करें",
+    "clear_all": "सब साफ़ करें",
+    "receipts": "रसीदें",
+    "toggle_sidebar": "साइडबार बदलें",
+    "toggle_theme": "थीम बदलें",
+    "select_language": "भाषा चुनें",
+    "run_quick_sync": "त्वरित सिंक चलाएँ",
+    "scan": "स्कैन",
+    "plan": "योजना",
+    "open": "खोलें",
+    "clear_filter": "फ़िल्टर हटाएँ",
+    "delete_all": "सब हटाएँ",
+    "receipt": "रसीद",
+    "saved": "सहेजा गया",
+    "copy": "कॉपी करें",
+    "reset": "रीसेट करें",
+    "duplicate": "डुप्लिकेट",
+    "new_policy": "नई नीति बनाएँ"
+  },
+  "common": {
+    "loading": "लोड हो रहा है…",
+    "saving": "सहेजा जा रहा है…",
+    "none": "कोई नहीं",
+    "unknown": "अज्ञात",
+    "enabled": "सक्रिय",
+    "disabled": "निष्क्रिय",
+    "arrow": "→"
+  },
+  "empty": {
+    "title": "यहाँ अभी कुछ नहीं है",
+    "desc": "शुरू करने के लिए कुछ बनाएँ या कनेक्ट करें।"
+  },
+  "export": {
+    "file_type": "फ़ाइल प्रकार चुनें",
+    "choose_location": "सेव स्थान चुनें",
+    "csv": "कॉमा-सेपरेटेड फ़ाइल",
+    "tsv": "टैब-सेपरेटेड फ़ाइल",
+    "json": "JSON फ़ाइल",
+    "txt": "टेक्स्ट फ़ाइल"
+  },
+  "modal": {
+    "confirm_title": "क्या आप सुनिश्चित हैं?",
+    "confirm_message": "कृपया इस कार्रवाई की पुष्टि करें।"
+  },
+  "dashboard": {
+    "title": "डैशबोर्ड",
+    "subtitle": "ऑपरेशन्स और हालिया गतिविधि का अवलोकन।",
+    "activity_title": "हालिया गतिविधि",
+    "activity": {
+      "progress": "प्रगति",
+      "run_state": "रन स्थिति"
+    }
+  },
+  "jobs": {
+    "title": "जॉब्स",
+    "view_runs": "रन्स",
+    "empty_title": "अभी कोई जॉब नहीं है।",
+    "empty_body": "नीति का उपयोग करके एंडपॉइंट्स के बीच सिंक करने के लिए एक जॉब बनाएँ।",
+    "edit_title": "जॉब संपादित करें",
+    "new": {
+      "title": "जॉब बनाएँ"
+    },
+    "headers": {
+      "name": "नाम",
+      "endpoints": "एंडपॉइंट्स",
+      "policy": "नीति",
+      "enabled": "सक्रिय",
+      "created": "बनाया गया",
+      "actions": "कार्रवाइयाँ"
+    },
+    "table": {
+      "name": "नाम",
+      "source_dest": "स्रोत → गंतव्य",
+      "policy": "नीति",
+      "status": "स्थिति",
+      "actions": "कार्रवाइयाँ"
+    },
+    "fields": {
+      "name": "नाम",
+      "description": "विवरण",
+      "source_endpoint": "स्रोत एंडपॉइंट",
+      "destination_endpoint": "गंतव्य एंडपॉइंट",
+      "policy": "नीति"
+    },
+    "placeholders": {
+      "name": "जैसे, रात का बैकअप",
+      "description_optional": "वैकल्पिक"
+    },
+    "steps": {
+      "basics": "मूल बातें",
+      "endpoints": "एंडपॉइंट्स",
+      "policy": "नीति",
+      "done": "पूर्ण"
+    },
+    "policy": {
+      "none": "कोई नहीं",
+      "id": "ID:",
+      "mode": "मोड:",
+      "checksum": "चेकसम:",
+      "unknown": "अज्ञात"
+    },
+    "status": {
+      "enabled": "सक्रिय",
+      "disabled": "निष्क्रिय"
+    },
+    "select_source": "स्रोत चुनें…",
+    "select_destination": "गंतव्य चुनें…",
+    "use_existing_policy": "मौजूदा नीति उपयोग करें",
+    "created_title": "जॉब बनाई गई।",
+    "created_body": "अब आप इसे जॉब्स पेज से चला सकते हैं।",
+    "delete_title": "जॉब हटाएँ?",
+    "delete_message": "यह जॉब “{name}” हटाएगा। इसे वापस नहीं किया जा सकता।",
+    "run_failed_alert": "जॉब चलाने में विफल: {message}",
+    "card": {
+      "source_label": "स्रोत",
+      "destination_label": "गंतव्य",
+      "dest_label": "लक्ष्य",
+      "policy_label": "नीति",
+      "policy_mode": "मोड",
+      "policy_checksum": "चेकसम"
+    }
+  },
+  "endpoints": {
+    "title": "एंडपॉइंट्स",
+    "create": "एंडपॉइंट जोड़ें",
+    "empty_title": "अभी कोई एंडपॉइंट नहीं है।",
+    "empty_body": "जॉब्स के लिए स्रोत और गंतव्य स्थान तय करने हेतु एंडपॉइंट्स बनाएँ।",
+    "new": {
+      "title": "एंडपॉइंट जोड़ें"
+    },
+    "headers": {
+      "name": "नाम",
+      "kind": "प्रकार",
+      "uri": "URI",
+      "created": "बनाया गया",
+      "actions": "कार्रवाइयाँ"
+    },
+    "form": {
+      "name": "एंडपॉइंट नाम",
+      "name_ph": "जैसे, Vault S3, Home NAS, Local Workspace",
+      "kind": "प्रकार",
+      "uri": "URI",
+      "uri_ph": "e.g. file:///D:/data or s3://bucket/prefix",
+      "uri_help": "Use a URI appropriate for the selected endpoint type.",
+      "name_label": "एंडपॉइंट नाम",
+      "name_placeholder": "जैसे, Vault S3, Home NAS, Local Workspace",
+      "type_label": "प्रकार",
+      "configuration_label": "कॉन्फ़िगरेशन",
+      "secret_hint": "सीक्रेट्स स्थानीय रूप से संग्रहीत होते हैं और लॉग्स में कभी नहीं लिखे जाते।"
+    },
+    "kinds": {
+      "local": "Local (file://)",
+      "s3": "S3 (s3://)",
+      "sftp": "SFTP (sftp://)",
+      "http": "HTTP(S)"
+    },
+    "delete_title": "एंडपॉइंट हटाएँ?",
+    "delete_message": "यह एंडपॉइंट “{name}” हटाएगा। इसे वापस नहीं किया जा सकता।",
+    "create_endpoint": "एंडपॉइंट बनाएँ",
+    "save_changes": "परिवर्तन सहेजें",
+    "name_required": "एंडपॉइंट नाम आवश्यक है।",
+    "loading": "लोड हो रहा है…",
+    "name_placeholder": "जैसे, Vault S3, Home NAS, Local Workspace",
+    "rename_edit": "नाम बदलें",
+    "delete_hint": "इस एंडपॉइंट को हटाएँ। इसे वापस नहीं किया जा सकता।",
+    "browse": "ब्राउज़…",
+    "local_prefix": "स्थानीय पाथ",
+    "add_local": "लोकल जोड़ें",
+    "kind": {
+      "local": "Local (file://)",
+      "s3": "S3 (s3://)",
+      "sftp": "SFTP (sftp://)",
+      "scp": "SCP (scp://)",
+      "ftp": "FTP (ftp://)",
+      "ftps": "FTPS (ftps://)",
+      "webdav": "WebDAV (webdav://)",
+      "https": "HTTP(S)",
+      "gdrive": "Google Drive",
+      "dropbox": "Dropbox",
+      "gcs": "Google Cloud Storage",
+      "azure_blob": "Azure Blob Storage"
+    }
+  },
+  "policies": {
+    "title": "नीतियाँ",
+    "create": "Create Policy",
+    "empty_title": "No policies yet.",
+    "empty_body": "नीतियाँ निर्धारित करती हैं कि डेटा कैसे स्कैन, तुलना और सत्यापित किया जाता है।",
+    "new": {
+      "title": "Create Policy"
+    },
+    "headers": {
+      "name": "नाम",
+      "mode": "मोड",
+      "created": "बनाया गया",
+      "actions": "कार्रवाइयाँ"
+    },
+    "form": {
+      "name": "नीति का नाम",
+      "name_ph": "जैसे, Mirror + Verify, Fast Sync",
+      "mode": "मोड",
+      "mode_help": "चुनें कि Nodus ऑब्जेक्ट्स की तुलना, ट्रांसफर और सत्यापन कैसे करेगा।"
+    },
+    "modes": {
+      "sync": "सिंक करें",
+      "mirror": "Mirror",
+      "dry_run": "ड्राय रन (कोई लिखाई नहीं)",
+      "one_way": "एकतरफ़ा",
+      "bidirectional": "द्विदिश"
+    },
+    "checksum": {
+      "blake3": "BLAKE3"
+    },
+    "new_policy_option": "नई नीति बनाएँ",
+    "new_policy_name": "नई नीति",
+    "selected_not_found": "चयनित नीति नहीं मिली।",
+    "unnamed": "बिना नाम",
+    "name_label": "नाम",
+    "name_placeholder": "नीति का नाम",
+    "mode_label": "मोड",
+    "checksum_label": "चेकसम",
+    "trash_on_delete": "हटाने पर ट्रैश में डालें",
+    "keep_on_source_delete": "स्रोत हटाए तब भी रखें",
+    "include_globs": "इन्क्लूड ग्लोब्स",
+    "exclude_globs": "एक्सक्लूड ग्लोब्स",
+    "include_placeholder": "e.g. **/*",
+    "exclude_placeholder": "e.g. node_modules/**, .git/**",
+    "delete_title": "नीति हटाएँ?",
+    "delete_message": "यह नीति “{name}” हटाएगा। इसे वापस नहीं किया जा सकता।"
+  },
+  "scan": {
+    "title": "स्कैन",
+    "empty_title": "अभी कोई स्कैन नहीं है।",
+    "empty_body": "ऑब्जेक्ट इन्वेंटरी भरने के लिए स्कैन चलाएँ।",
+    "unknown_job": "अज्ञात जॉब",
+    "labels": {
+      "scan_id": "स्कैन ID",
+      "job_id": "जॉब ID",
+      "objects": "ऑब्जेक्ट्स",
+      "size": "आकार",
+      "scanned": "स्कैन किया गया"
+    },
+    "objects_region": "स्कैन {id} के लिए ऑब्जेक्ट्स",
+    "no_objects": "इस स्कैन के लिए कोई ऑब्जेक्ट नहीं है।",
+    "table": {
+      "object_name": "ऑब्जेक्ट नाम",
+      "object_type": "ऑब्जेक्ट प्रकार",
+      "size": "आकार"
+    },
+    "export": {
+      "scan_label": "स्कैन ID",
+      "file_type": "निर्यात फ़ाइल प्रकार चुनें"
+    },
+    "clear_title": "सभी स्कैन साफ़ करें?",
+    "clear_message": "यह सभी स्कैन इतिहास प्रविष्टियाँ हटा देगा। इसे वापस नहीं किया जा सकता।",
+    "delete_title": "स्कैन हटाएँ?",
+    "delete_message": "यह स्कैन {id} हटा देगा।",
+    "delete_message_generic": "यह स्कैन हटा देगा।"
+  },
+  "runs": {
+    "title": "रन्स",
+    "empty_title": "अभी कोई रन नहीं है।",
+    "empty_body": "जॉब्स चलने के बाद, आप यहाँ रन इतिहास देखेंगे।",
+    "headers": {
+      "run_id": "रन ID",
+      "job": "जॉब",
+      "job_name": "जॉब नाम",
+      "endpoints": "एंडपॉइंट्स",
+      "status": "स्थिति",
+      "checksum": "चेकसम",
+      "started": "शुरू हुआ",
+      "finished": "समाप्त",
+      "actions": "कार्रवाइयाँ"
+    },
+    "checksum": {
+      "not_generated": "जनरेट नहीं हुआ",
+      "verified": "सत्यापित",
+      "unverified": "असत्यापित",
+      "partial": "आंशिक"
+    },
+    "export": {
+      "run_label": "रन ID",
+      "file_type": "निर्यात फ़ाइल प्रकार चुनें",
+      "all_title": "सारा डेटा निर्यात करें",
+      "single_title": "रन निर्यात करें"
+    },
+    "clear_title": "सभी रन साफ़ करें?",
+    "clear_message": "यह सभी रन इतिहास और रसीदें हटा देगा। इसे वापस नहीं किया जा सकता।",
+    "delete_title": "रन हटाएँ?",
+    "delete_message": "यह रन हटाएगा",
+    "delete_message_generic": "यह रन हटाएगा।"
+  },
+  "validation": {
+    "required": "{field} आवश्यक है।"
+  },
+  "receipts": {
+    "title": "रसीदें",
+    "run_filter": "रन: {id}",
+    "search_placeholder": "रसीदें खोजें…",
+    "created": "बनाया गया",
+    "merkle_root": "Merkle root",
+    "manifest": "मैनिफ़ेस्ट",
+    "status": "स्थिति",
+    "actions": "कार्रवाइयाँ",
+    "verified": "सत्यापित",
+    "unverified": "असत्यापित",
+    "partial": "आंशिक",
+    "unknown": "अज्ञात",
+    "detail": {
+      "title": "रसीद विवरण",
+      "id": "रसीद ID",
+      "merkle_root": "Merkle root",
+      "manifest": "मैनिफ़ेस्ट",
+      "manifest_path": "मैनिफ़ेस्ट पाथ",
+      "reverify": "फिर से सत्यापित करें",
+      "pack_capsule": "कैप्सूल पैक करें",
+      "saved": "यहाँ सहेजा गया",
+      "manifest_files": "मैनिफ़ेस्ट फ़ाइलें",
+      "name": "नाम",
+      "path": "पाथ",
+      "mime": "MIME",
+      "modified": "संशोधित",
+      "size": "आकार",
+      "chunks": "चंक्स"
+    }
+  },
+  "capsules": {
+    "title": "कैप्सूल",
+    "headers": {
+      "created": "बनाया गया",
+      "job": "जॉब",
+      "run": "चलाएँ",
+      "merkle": "Merkle",
+      "manifest": "मैनिफ़ेस्ट",
+      "status": "स्थिति",
+      "actions": "कार्रवाइयाँ"
+    },
+    "verified": "सत्यापित",
+    "unverified": "असत्यापित",
+    "partial": "आंशिक",
+    "unknown": "अज्ञात",
+    "pack": "पैक",
+    "delete_title": "कैप्सूल हटाएँ?",
+    "delete_message": "यह कैप्सूल {id} हटाएगा। इसे वापस नहीं किया जा सकता।",
+    "delete_all_title": "सभी कैप्सूल हटाएँ?",
+    "delete_all_message": "यह सभी कैप्सूल हटा देगा। इसे वापस नहीं किया जा सकता।",
+    "empty_title": "अभी कोई कैप्सूल नहीं है।",
+    "empty_body": "इसे यहाँ देखने के लिए सत्यापित रसीद से कैप्सूल पैक करें।",
+    "packing": "पैक हो रहा है…",
+    "clear_title": "सभी कैप्सूल हटाएँ?",
+    "clear_message": "यह सभी कैप्सूल हटा देगा। इसे वापस नहीं किया जा सकता।",
+    "pack_tauri_only": "पैकिंग केवल Tauri डेस्कटॉप ऐप में उपलब्ध है।",
+    "save_title": "कैप्सूल सहेजें",
+    "file_type": "Nodus कैप्सूल"
+  },
+  "logs": {
+    "title": "लॉग्स",
+    "empty": "अभी कोई लॉग नहीं है।",
+    "filter_placeholder": "लॉग्स फ़िल्टर करें…",
+    "filter_aria": "लॉग्स फ़िल्टर करें",
+    "table_aria": "लॉग्स तालिका",
+    "clear_all": "Clear all",
+    "clear_title": "सभी लॉग्स साफ़ करें?",
+    "clear_message": "यह सभी लॉग्स हटा देगा। इसे वापस नहीं किया जा सकता।",
+    "level": {
+      "info": "जानकारी",
+      "warn": "चेतावनी",
+      "error": "त्रुटि",
+      "debug": "Debug",
+      "trace": "Trace"
+    },
+    "reset": "रीसेट करें"
+  },
+  "footer": {
+    "tagline": "सुरक्षित। सत्यापन योग्य। निर्धारक।",
+    "copyright": "© 2026 Nodus"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "appearance": {
+      "title": "दिखावट",
+      "theme_label": "थीम",
+      "theme_dark": "डार्क",
+      "hint_dark": "कम रोशनी वाले वातावरण के लिए डार्क थीम"
+    },
+    "language": {
+      "title": "भाषा",
+      "label": "भाषा",
+      "help": "एप्लिकेशन भाषा चुनें"
+    },
+    "layout": {
+      "title": "लेआउट",
+      "keep_sidebar_open": "साइडबार खुला रखें"
+    },
+    "diagnostics": {
+      "title": "डायग्नोस्टिक्स",
+      "app_version": "ऐप संस्करण",
+      "status": "स्थिति",
+      "online": "ऑनलाइन",
+      "offline": "ऑफ़लाइन"
+    },
+    "logs": {
+      "title": "लॉग्स",
+      "clear_all": "सभी लॉग्स साफ़ करें"
+    }
+  }
+}

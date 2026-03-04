@@ -1,0 +1,450 @@
+{
+  "app": {
+    "name": "Nodus",
+    "search_placeholder": "Rechercher des tâches, endpoints, reçus…",
+    "tauri_required": "Cette application doit être exécutée dans le client bureau (Tauri).",
+    "not_found_title": "Page introuvable",
+    "not_found_body": "La page que vous recherchez n’existe pas.",
+    "back_to_dashboard": "Retour au tableau de bord"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "endpoints": "Endpoints",
+    "jobs": "Tâches",
+    "policies": "Politiques",
+    "scan": "Analyse",
+    "runs": "Exécutions",
+    "capsules": "Capsules",
+    "logs": "Journaux",
+    "settings": "Paramètres"
+  },
+  "nav_group": {
+    "operations": "Opérations",
+    "observability": "Observabilité",
+    "admin": "Administration"
+  },
+  "actions": {
+    "new_job": "Nouvelle tâche",
+    "add_endpoint": "Ajouter un endpoint",
+    "create_job": "Créer une tâche",
+    "run": "Exécuter",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "next": "Suivant",
+    "back": "Retour",
+    "save": "Enregistrer",
+    "saving": "Enregistrement…",
+    "refresh": "Rafraîchir",
+    "search": "Rechercher",
+    "sync": "Sync",
+    "export": "Exporter",
+    "export_all": "Tout exporter",
+    "clear_all": "Tout effacer",
+    "receipts": "Reçus",
+    "toggle_sidebar": "Afficher/Masquer la barre latérale",
+    "toggle_theme": "Changer le thème",
+    "select_language": "Sélectionner la langue",
+    "run_quick_sync": "Lancer une synchronisation rapide",
+    "scan": "Analyse",
+    "plan": "Planifier",
+    "open": "Ouvrir",
+    "clear_filter": "Effacer le filtre",
+    "delete_all": "Tout supprimer",
+    "receipt": "Reçu",
+    "saved": "Enregistré",
+    "copy": "Copier",
+    "reset": "Réinitialiser",
+    "duplicate": "Dupliquer",
+    "new_policy": "Créer une nouvelle politique"
+  },
+  "common": {
+    "loading": "Chargement…",
+    "saving": "Enregistrement…",
+    "none": "Aucun",
+    "unknown": "Inconnu",
+    "enabled": "Activé",
+    "disabled": "Désactivé",
+    "arrow": "→"
+  },
+  "empty": {
+    "title": "Rien pour le moment",
+    "desc": "Créez ou connectez quelque chose pour commencer."
+  },
+  "export": {
+    "file_type": "Sélectionner le type de fichier",
+    "choose_location": "Sélectionner l’emplacement d’enregistrement",
+    "csv": "Fichier séparé par des virgules",
+    "tsv": "Fichier séparé par des tabulations",
+    "json": "Fichier JSON",
+    "txt": "Fichier texte"
+  },
+  "modal": {
+    "confirm_title": "Êtes-vous sûr ?",
+    "confirm_message": "Veuillez confirmer cette action."
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Aperçu des opérations et de l’activité récente.",
+    "activity_title": "Activité récente",
+    "activity": {
+      "progress": "Progression",
+      "run_state": "État d’exécution"
+    }
+  },
+  "jobs": {
+    "title": "Tâches",
+    "view_runs": "Exécutions",
+    "empty_title": "Aucune tâche pour le moment.",
+    "empty_body": "Créez une tâche pour synchroniser entre des endpoints via une politique.",
+    "edit_title": "Modifier la tâche",
+    "new": {
+      "title": "Créer une tâche"
+    },
+    "headers": {
+      "name": "Nom",
+      "endpoints": "Endpoints",
+      "policy": "Politique",
+      "enabled": "Activé",
+      "created": "Créé",
+      "actions": "Actions"
+    },
+    "table": {
+      "name": "Nom",
+      "source_dest": "Source → Destination",
+      "policy": "Politique",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "fields": {
+      "name": "Nom",
+      "description": "Description",
+      "source_endpoint": "Endpoint source",
+      "destination_endpoint": "Endpoint de destination",
+      "policy": "Politique"
+    },
+    "placeholders": {
+      "name": "ex. Sauvegarde nocturne",
+      "description_optional": "Optionnel"
+    },
+    "steps": {
+      "basics": "Bases",
+      "endpoints": "Endpoints",
+      "policy": "Politique",
+      "done": "Terminé"
+    },
+    "policy": {
+      "none": "Aucun",
+      "id": "ID :",
+      "mode": "Mode :",
+      "checksum": "Somme de contrôle :",
+      "unknown": "Inconnu"
+    },
+    "status": {
+      "enabled": "Activé",
+      "disabled": "Désactivé"
+    },
+    "select_source": "Sélectionner la source…",
+    "select_destination": "Sélectionner la destination…",
+    "use_existing_policy": "Utiliser une politique existante",
+    "created_title": "Tâche créée.",
+    "created_body": "Vous pouvez maintenant l’exécuter depuis la page Tâches.",
+    "delete_title": "Supprimer la tâche ?",
+    "delete_message": "Cela supprimera la tâche « {name} ». Cette action est irréversible.",
+    "run_failed_alert": "Échec de l’exécution de la tâche : {message}",
+    "card": {
+      "source_label": "Source",
+      "destination_label": "Destination",
+      "dest_label": "Cible",
+      "policy_label": "Politique",
+      "policy_mode": "Mode",
+      "policy_checksum": "Somme de contrôle"
+    }
+  },
+  "endpoints": {
+    "title": "Endpoints",
+    "create": "Ajouter un endpoint",
+    "empty_title": "Aucun endpoint pour le moment.",
+    "empty_body": "Créez des endpoints pour définir les emplacements source et destination des tâches.",
+    "new": {
+      "title": "Ajouter un endpoint"
+    },
+    "headers": {
+      "name": "Nom",
+      "kind": "Type",
+      "uri": "URI",
+      "created": "Créé",
+      "actions": "Actions"
+    },
+    "form": {
+      "name": "Nom de l’endpoint",
+      "name_ph": "ex. Coffre S3, NAS maison, Espace de travail local",
+      "kind": "Type",
+      "uri": "URI",
+      "uri_ph": "e.g. file:///D:/data or s3://bucket/prefix",
+      "uri_help": "Use a URI appropriate for the selected endpoint type.",
+      "name_label": "Nom de l’endpoint",
+      "name_placeholder": "ex. Coffre S3, NAS maison, Espace de travail local",
+      "type_label": "Type",
+      "configuration_label": "Configuration",
+      "secret_hint": "Les secrets sont stockés localement et ne sont jamais écrits dans les journaux."
+    },
+    "kinds": {
+      "local": "Local (file://)",
+      "s3": "S3 (s3://)",
+      "sftp": "SFTP (sftp://)",
+      "http": "HTTP(S)"
+    },
+    "delete_title": "Supprimer l’endpoint ?",
+    "delete_message": "Cela supprimera l’endpoint « {name} ». Cette action est irréversible.",
+    "create_endpoint": "Créer un endpoint",
+    "save_changes": "Enregistrer les modifications",
+    "name_required": "Le nom de l’endpoint est requis.",
+    "loading": "Chargement…",
+    "name_placeholder": "ex. Coffre S3, NAS maison, Espace de travail local",
+    "rename_edit": "Renommer",
+    "delete_hint": "Supprimer cet endpoint. Cette action est irréversible.",
+    "browse": "Parcourir…",
+    "local_prefix": "Chemin local",
+    "add_local": "Ajouter local",
+    "kind": {
+      "local": "Local (file://)",
+      "s3": "S3 (s3://)",
+      "sftp": "SFTP (sftp://)",
+      "scp": "SCP (scp://)",
+      "ftp": "FTP (ftp://)",
+      "ftps": "FTPS (ftps://)",
+      "webdav": "WebDAV (webdav://)",
+      "https": "HTTP(S)",
+      "gdrive": "Google Drive",
+      "dropbox": "Dropbox",
+      "gcs": "Google Cloud Storage",
+      "azure_blob": "Azure Blob Storage"
+    }
+  },
+  "policies": {
+    "title": "Politiques",
+    "create": "Create Policy",
+    "empty_title": "No policies yet.",
+    "empty_body": "Les politiques définissent comment les données sont analysées, comparées et vérifiées.",
+    "new": {
+      "title": "Create Policy"
+    },
+    "headers": {
+      "name": "Nom",
+      "mode": "Mode",
+      "created": "Créé",
+      "actions": "Actions"
+    },
+    "form": {
+      "name": "Nom de la politique",
+      "name_ph": "ex. Miroir + Vérification, Sync rapide",
+      "mode": "Mode",
+      "mode_help": "Choisissez comment Nodus compare, transfère et vérifie les objets."
+    },
+    "modes": {
+      "sync": "Sync",
+      "mirror": "Miroir",
+      "dry_run": "Simulation (aucune écriture)",
+      "one_way": "Sens unique",
+      "bidirectional": "Bidirectionnel"
+    },
+    "checksum": {
+      "blake3": "BLAKE3"
+    },
+    "new_policy_option": "Créer une nouvelle politique",
+    "new_policy_name": "Nouvelle politique",
+    "selected_not_found": "Politique sélectionnée introuvable.",
+    "unnamed": "Sans nom",
+    "name_label": "Nom",
+    "name_placeholder": "Nom de la politique",
+    "mode_label": "Mode",
+    "checksum_label": "Somme de contrôle",
+    "trash_on_delete": "Mettre à la corbeille lors de la suppression",
+    "keep_on_source_delete": "Conserver quand la source supprime",
+    "include_globs": "Inclure des motifs",
+    "exclude_globs": "Exclure des motifs",
+    "include_placeholder": "e.g. **/*",
+    "exclude_placeholder": "e.g. node_modules/**, .git/**",
+    "delete_title": "Supprimer la politique ?",
+    "delete_message": "Cela supprimera la politique « {name} ». Cette action est irréversible."
+  },
+  "scan": {
+    "title": "Analyse",
+    "empty_title": "Aucune analyse pour le moment.",
+    "empty_body": "Lancez une analyse pour remplir l’inventaire des objets.",
+    "unknown_job": "Tâche inconnue",
+    "labels": {
+      "scan_id": "ID d’analyse",
+      "job_id": "ID de tâche",
+      "objects": "Objets",
+      "size": "Taille",
+      "scanned": "Analysé"
+    },
+    "objects_region": "Objets pour l’analyse {id}",
+    "no_objects": "Aucun objet pour cette analyse.",
+    "table": {
+      "object_name": "Nom de l’objet",
+      "object_type": "Type d’objet",
+      "size": "Taille"
+    },
+    "export": {
+      "scan_label": "ID d’analyse",
+      "file_type": "Sélectionner le type de fichier d’export"
+    },
+    "clear_title": "Effacer toutes les analyses ?",
+    "clear_message": "Cela supprimera tout l’historique des analyses. Cette action est irréversible.",
+    "delete_title": "Supprimer l’analyse ?",
+    "delete_message": "Cela supprimera l’analyse {id}.",
+    "delete_message_generic": "Cela supprimera l’analyse."
+  },
+  "runs": {
+    "title": "Exécutions",
+    "empty_title": "Aucune exécution pour le moment.",
+    "empty_body": "Une fois les tâches exécutées, vous verrez ici leur historique d’exécution.",
+    "headers": {
+      "run_id": "ID d’exécution",
+      "job": "Tâche",
+      "job_name": "Nom de la tâche",
+      "endpoints": "Endpoints",
+      "status": "Statut",
+      "checksum": "Somme de contrôle",
+      "started": "Démarré",
+      "finished": "Terminé",
+      "actions": "Actions"
+    },
+    "checksum": {
+      "not_generated": "Non généré",
+      "verified": "Vérifié",
+      "unverified": "Non vérifié",
+      "partial": "Partiel"
+    },
+    "export": {
+      "run_label": "ID d’exécution",
+      "file_type": "Sélectionner le type de fichier d’export",
+      "all_title": "Exporter toutes les données",
+      "single_title": "Exporter l’exécution"
+    },
+    "clear_title": "Effacer toutes les exécutions ?",
+    "clear_message": "Cela supprimera tout l’historique des exécutions et les reçus. Cette action est irréversible.",
+    "delete_title": "Supprimer l’exécution ?",
+    "delete_message": "Cela supprimera l’exécution",
+    "delete_message_generic": "Cela supprimera l’exécution."
+  },
+  "validation": {
+    "required": "{field} est requis."
+  },
+  "receipts": {
+    "title": "Reçus",
+    "run_filter": "Exécution : {id}",
+    "search_placeholder": "Rechercher des reçus…",
+    "created": "Créé",
+    "merkle_root": "Racine Merkle",
+    "manifest": "Manifeste",
+    "status": "Statut",
+    "actions": "Actions",
+    "verified": "Vérifié",
+    "unverified": "Non vérifié",
+    "partial": "Partiel",
+    "unknown": "Inconnu",
+    "detail": {
+      "title": "Détails du reçu",
+      "id": "ID du reçu",
+      "merkle_root": "Racine Merkle",
+      "manifest": "Manifeste",
+      "manifest_path": "Chemin du manifeste",
+      "reverify": "Revérifier",
+      "pack_capsule": "Assembler la capsule",
+      "saved": "Enregistré à",
+      "manifest_files": "Fichiers du manifeste",
+      "name": "Nom",
+      "path": "Chemin",
+      "mime": "MIME",
+      "modified": "Modifié",
+      "size": "Taille",
+      "chunks": "Blocs"
+    }
+  },
+  "capsules": {
+    "title": "Capsules",
+    "headers": {
+      "created": "Créé",
+      "job": "Tâche",
+      "run": "Exécuter",
+      "merkle": "Merkle",
+      "manifest": "Manifeste",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "verified": "Vérifié",
+    "unverified": "Non vérifié",
+    "partial": "Partiel",
+    "unknown": "Inconnu",
+    "pack": "Assembler",
+    "delete_title": "Supprimer la capsule ?",
+    "delete_message": "Cela supprimera la capsule {id}. Cette action est irréversible.",
+    "delete_all_title": "Supprimer toutes les capsules ?",
+    "delete_all_message": "Cela supprimera toutes les capsules. Cette action est irréversible.",
+    "empty_title": "Aucune capsule pour le moment.",
+    "empty_body": "Assemblez une capsule à partir d’un reçu vérifié pour la voir ici.",
+    "packing": "Assemblage…",
+    "clear_title": "Supprimer toutes les capsules ?",
+    "clear_message": "Cela supprimera toutes les capsules. Cette action est irréversible.",
+    "pack_tauri_only": "L’assemblage n’est disponible que dans l’application bureau Tauri.",
+    "save_title": "Enregistrer la capsule",
+    "file_type": "Capsule Nodus"
+  },
+  "logs": {
+    "title": "Journaux",
+    "empty": "Aucun journal pour le moment.",
+    "filter_placeholder": "Filtrer les journaux…",
+    "filter_aria": "Filtrer les journaux",
+    "table_aria": "Table des journaux",
+    "clear_all": "Clear all",
+    "clear_title": "Effacer tous les journaux ?",
+    "clear_message": "Cela supprimera tous les journaux. Cette action est irréversible.",
+    "level": {
+      "info": "Info",
+      "warn": "Avertissement",
+      "error": "Erreur",
+      "debug": "Debug",
+      "trace": "Trace"
+    },
+    "reset": "Réinitialiser"
+  },
+  "footer": {
+    "tagline": "Sécurisé. Vérifiable. Déterministe.",
+    "copyright": "© 2026 Nodus"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "appearance": {
+      "title": "Apparence",
+      "theme_label": "Thème",
+      "theme_dark": "Sombre",
+      "hint_dark": "Thème sombre pour les environnements à faible luminosité"
+    },
+    "language": {
+      "title": "Langue",
+      "label": "Langue",
+      "help": "Sélectionnez la langue de l’application"
+    },
+    "layout": {
+      "title": "Disposition",
+      "keep_sidebar_open": "Garder la barre latérale ouverte"
+    },
+    "diagnostics": {
+      "title": "Diagnostics",
+      "app_version": "Version de l’application",
+      "status": "Statut",
+      "online": "En ligne",
+      "offline": "Hors ligne"
+    },
+    "logs": {
+      "title": "Journaux",
+      "clear_all": "Tout effacer"
+    }
+  }
+}

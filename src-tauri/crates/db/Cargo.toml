@@ -1,0 +1,27 @@
+[package]
+name = "nodus-db"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "nodus_db"
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+once_cell = "1.19"
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+log = { workspace = true }
+dirs-next = { workspace = true }
+uuid = { workspace = true }
+
+sqlx = { workspace = true }
+tokio = { workspace = true }
+redb = "2"

@@ -1,0 +1,26 @@
+version: "3.8"
+services:
+  ftp:
+    build:
+      context: ./services/ftp
+    container_name: nodus-ftp
+    ports:
+      - "2121:21"
+      - "30000-30009:30000-30009"
+    volumes:
+      - ./ftp-data:/home/ftpuser/data
+    restart: unless-stopped
+
+  sftp:
+    build:
+      context: ./services/sftp
+    container_name: nodus-sftp
+    ports:
+      - "2222:22"
+    volumes:
+      - ./sftp-data:/home/sftpuser/upload
+    restart: unless-stopped
+
+networks:
+  default:
+    name: nodus-integration

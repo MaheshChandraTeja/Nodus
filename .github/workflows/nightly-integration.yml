@@ -1,0 +1,5 @@
+﻿name: Nightly Integration
+
+on:
+  schedule:
+    - cron: '0 20 * * *' 

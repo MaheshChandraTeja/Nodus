@@ -1,0 +1,320 @@
+﻿
+@use "sass:color";
+
+
+$nodus-primary: #4e8cff; 
+$nodus-accent:  #21c997; 
+$nodus-dark:    #0f1116;
+$nodus-light:   #f7f8fa;
+
+
+$primary: $nodus-primary;
+$link: $nodus-accent;
+$family-sans-serif: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+$body-background-color: $nodus-dark;
+$body-color: #e8eef9;
+$scheme-main: $nodus-dark;
+$scheme-invert: #111316;
+$card-background-color: color.mix(#fff, $nodus-dark, 6%);
+$navbar-background-color: color.mix(#000, $nodus-dark, 10%);
+$menu-item-active-background-color: color.mix($nodus-primary, $nodus-dark, 12%);
+
+
+$control-border-width: 1px;
+$radius: 12px;
+$radius-large: 16px;
+
+@use "bulma/bulma";
+
+
+html, body, #app { height: 100%; }
+html.theme-dark { background: $nodus-dark; }
+html.theme-dark .box,
+html.theme-dark .card { backdrop-filter: saturate(120%) blur(4px); }
+html.theme-dark .tag.is-light {
+  background: #f1f5f9;
+  color: #111827;
+  border: 1px solid rgba(15,23,42,0.12);
+}
+html.theme-dark .tag.is-warning.is-light,
+html.theme-dark .tag.is-info.is-light,
+html.theme-dark .tag.is-success.is-light,
+html.theme-dark .tag.is-danger.is-light {
+  color: #111827;
+}
+
+html:not(.theme-dark) {
+  background: $nodus-light;
+}
+html:not(.theme-dark) body {
+  background: $nodus-light;
+  color: #1f2937;
+}
+html:not(.theme-dark) .navbar.is-dark {
+  background: #f2f5f9;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+html:not(.theme-dark) .navbar.is-dark .navbar-item,
+html:not(.theme-dark) .navbar.is-dark .navbar-link,
+html:not(.theme-dark) .navbar.is-dark .title,
+html:not(.theme-dark) .navbar.is-dark .button {
+  color: #1f2937;
+}
+html:not(.theme-dark) .navbar.is-dark .button:not(.is-primary):not(.is-success):not(.is-link):not(.is-info):not(.is-warning):not(.is-danger) {
+  background: #ffffff;
+  border-color: rgba(15,23,42,0.12);
+  color: #1f2937;
+}
+html:not(.theme-dark) .navbar.is-dark .button:not(.is-primary):not(.is-success):not(.is-link):not(.is-info):not(.is-warning):not(.is-danger):hover {
+  background: #eef2f7;
+}
+html:not(.theme-dark) .navbar.is-dark .button.is-dark {
+  background: #e6edf7;
+  border-color: rgba(15,23,42,0.12);
+  color: #1f2937;
+}
+html:not(.theme-dark) .navbar.is-dark .button.is-dark:hover {
+  background: #dde6f4;
+}
+html:not(.theme-dark) .navbar.is-dark .button.is-light {
+  background: #ffffff;
+  border-color: rgba(15,23,42,0.12);
+  color: #1f2937;
+}
+html:not(.theme-dark) .aside {
+  background: #f4f6fb;
+  border-right: 1px solid rgba(0,0,0,0.08);
+}
+html:not(.theme-dark) .box,
+html:not(.theme-dark) .card,
+html:not(.theme-dark) .table,
+html:not(.theme-dark) .modal-card,
+html:not(.theme-dark) .notification {
+  background: #ffffff;
+  color: #1f2937;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 6px 18px rgba(15,23,42,0.08);
+}
+html:not(.theme-dark) .modal-background {
+  background: rgba(15,23,42,0.18);
+}
+html:not(.theme-dark) .modal-card-head,
+html:not(.theme-dark) .modal-card-foot {
+  background: #f8fafc;
+  border-color: rgba(15,23,42,0.08);
+}
+html:not(.theme-dark) .modal-card-title {
+  color: #111827;
+}
+html:not(.theme-dark) .modal-card-body {
+  background: #ffffff;
+  color: #1f2937;
+}
+html:not(.theme-dark) .modal-card-body .content,
+html:not(.theme-dark) .modal-card-body p,
+html:not(.theme-dark) .modal-card-body .label {
+  color: #1f2937;
+}
+html:not(.theme-dark) .modal-card .button:not(.is-primary):not(.is-success):not(.is-link):not(.is-info):not(.is-warning):not(.is-danger) {
+  background: #ffffff;
+  border-color: rgba(15,23,42,0.12);
+  color: #1f2937;
+}
+html:not(.theme-dark) .modal-card .button:not(.is-primary):not(.is-success):not(.is-link):not(.is-info):not(.is-warning):not(.is-danger):hover {
+  background: #eef2f7;
+}
+html:not(.theme-dark) .card-header,
+html:not(.theme-dark) .card-footer {
+  background: #f8fafc;
+  border-color: rgba(15,23,42,0.08);
+}
+html:not(.theme-dark) .card-footer-item {
+  border-color: rgba(15,23,42,0.08);
+}
+html:not(.theme-dark) .title,
+html:not(.theme-dark) .label,
+html:not(.theme-dark) .menu-label,
+html:not(.theme-dark) .card-header-title,
+html:not(.theme-dark) .content,
+html:not(.theme-dark) .table th,
+html:not(.theme-dark) .table td {
+  color: #1f2937;
+}
+html:not(.theme-dark) .menu-list a {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #1f2937;
+}
+html:not(.theme-dark) .menu-list a.is-active {
+  background: #e6efff;
+  border-color: rgba(78,140,255,0.25);
+  color: #1f2937;
+}
+html:not(.theme-dark) .menu-list a:hover {
+  background: #eef3ff;
+  border-color: rgba(15,23,42,0.08);
+  color: #1f2937;
+}
+html:not(.theme-dark) .menu-list a:focus-visible {
+  outline: 2px solid rgba(78,140,255,0.45);
+  outline-offset: 2px;
+}
+html:not(.theme-dark) .input,
+html:not(.theme-dark) .textarea,
+html:not(.theme-dark) .select select {
+  background: #ffffff;
+  border-color: rgba(15,23,42,0.14);
+  color: #1f2937;
+}
+html:not(.theme-dark) .input::placeholder,
+html:not(.theme-dark) .textarea::placeholder {
+  color: #6b7280;
+}
+html:not(.theme-dark) .tag.is-light {
+  background: #eef2f7;
+  color: #374151;
+  border: 1px solid rgba(15,23,42,0.08);
+}
+html:not(.theme-dark) .tag.is-dark.is-light {
+  background: #e5eaf3;
+  color: #1f2937;
+  border: 1px solid rgba(15,23,42,0.08);
+}
+html:not(.theme-dark) .card-footer-item.button.is-text {
+  color: #4b5563;
+  font-weight: 600;
+  text-decoration: none;
+}
+html:not(.theme-dark) .card-footer-item.button.is-text:hover {
+  background: #eef2f7;
+  color: #1f2937;
+}
+html:not(.theme-dark) .card-footer-item.button.is-text.is-success {
+  color: #0f7b5f;
+}
+html:not(.theme-dark) .card-footer-item.button.is-text.is-success:hover {
+  background: rgba(33,201,151,0.15);
+  color: #0b624a;
+}
+html:not(.theme-dark) .content strong {
+  color: #111827;
+}
+
+html:not(.theme-dark) .table {
+  background: #ffffff;
+  color: #1f2937;
+  border-color: rgba(15,23,42,0.08);
+}
+html:not(.theme-dark) .table thead th {
+  background: #f8fafc;
+  color: #1f2937;
+  border-bottom: 1px solid rgba(15,23,42,0.12);
+}
+html:not(.theme-dark) .table td,
+html:not(.theme-dark) .table th {
+  color: #1f2937;
+}
+html:not(.theme-dark) .table tbody tr td strong {
+  color: #111827;
+}
+html:not(.theme-dark) .table tbody tr td {
+  color: #1f2937;
+}
+html:not(.theme-dark) .endpoints .name {
+  color: #111827;
+}
+html:not(.theme-dark) .endpoints .path-line,
+html:not(.theme-dark) .endpoints .path-line .mono {
+  color: #1f2937;
+}
+html:not(.theme-dark) .endpoints .tag.kind {
+  background: #e5eaf3;
+  color: #1f2937;
+  border: 1px solid rgba(15,23,42,0.08);
+}
+html:not(.theme-dark) .endpoints hr {
+  border-color: rgba(15,23,42,0.12);
+}
+html:not(.theme-dark) .table.is-striped tbody tr:not(.is-selected):nth-child(even) {
+  background: #f6f8fb;
+}
+html:not(.theme-dark) .table.is-striped tbody tr:not(.is-selected):nth-child(odd) {
+  background: #ffffff;
+}
+html:not(.theme-dark) .table.is-striped tbody tr:not(.is-selected) td,
+html:not(.theme-dark) .table.is-striped tbody tr:not(.is-selected) th {
+  color: #1f2937;
+}
+html:not(.theme-dark) .table.is-hoverable tbody tr:not(.is-selected):hover {
+  background: #eaf0f9 !important;
+}
+html:not(.theme-dark) .table.is-hoverable tbody tr:not(.is-selected):hover td,
+html:not(.theme-dark) .table.is-hoverable tbody tr:not(.is-selected):hover th {
+  color: #111827 !important;
+}
+html:not(.theme-dark) .table tbody tr:hover {
+  background: #eaf0f9 !important;
+}
+html:not(.theme-dark) .table tbody tr:hover td,
+html:not(.theme-dark) .table tbody tr:hover th {
+  color: #111827 !important;
+}
+html:not(.theme-dark) .table .tag {
+  color: #1f2937;
+}
+html:not(.theme-dark) .table .button {
+  background: #ffffff;
+  border-color: rgba(15,23,42,0.12);
+  color: #1f2937;
+}
+html:not(.theme-dark) .table .button:hover {
+  background: #eef2f7;
+}
+html:not(.theme-dark) code {
+  background: #eef2f7;
+  color: #111827;
+  border: 1px solid rgba(15,23,42,0.12);
+}
+html:not(.theme-dark) .receipt-detail strong {
+  color: #111827;
+}
+html:not(.theme-dark) .receipt-detail .is-size-7 {
+  color: #1f2937;
+}
+
+.navbar.is-dark {
+  background: $navbar-background-color;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.aside {
+  background: color.mix(#000, $nodus-dark, 8%);
+  border-right: 1px solid rgba(255,255,255,0.06);
+}
+
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,.25) transparent;
+}
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: rgba(255,255,255,.25); border-radius: 8px; }
+
+
+.is-draggable { user-select: none; -webkit-user-drag: none; }
+.is-quiet { opacity: .75; }
+
+.app-main {
+  overflow: auto;
+}
+
+.table {
+  table-layout: fixed;
+}
+
+.table td,
+.table th {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

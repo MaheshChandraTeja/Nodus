@@ -1,0 +1,450 @@
+{
+  "app": {
+    "name": "Nodus",
+    "search_placeholder": "Поиск задач, конечных точек, квитанций…",
+    "tauri_required": "This app must be run in the desktop client (Tauri).",
+    "not_found_title": "Страница не найдена",
+    "not_found_body": "Страница, которую вы ищете, не существует.",
+    "back_to_dashboard": "Вернуться к панели"
+  },
+  "nav": {
+    "dashboard": "Панель",
+    "endpoints": "Конечные точки",
+    "jobs": "Задачи",
+    "policies": "Политики",
+    "scan": "Сканирование",
+    "runs": "Запуски",
+    "capsules": "Капсулы",
+    "logs": "Журналы",
+    "settings": "Настройки"
+  },
+  "nav_group": {
+    "operations": "Operations",
+    "observability": "Observability",
+    "admin": "Admin"
+  },
+  "actions": {
+    "new_job": "New Job",
+    "add_endpoint": "Add Endpoint",
+    "create_job": "Create Job",
+    "run": "Запустить",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "confirm": "Подтвердить",
+    "cancel": "Отмена",
+    "close": "Close",
+    "next": "Next",
+    "back": "Back",
+    "save": "Сохранить",
+    "saving": "Сохранение…",
+    "refresh": "Refresh",
+    "search": "Search",
+    "sync": "Sync",
+    "export": "Export",
+    "export_all": "Export All",
+    "clear_all": "Clear All",
+    "receipts": "Receipts",
+    "toggle_sidebar": "Toggle sidebar",
+    "toggle_theme": "Toggle theme",
+    "select_language": "Select language",
+    "run_quick_sync": "Run quick sync",
+    "scan": "Сканирование",
+    "plan": "Plan",
+    "open": "Open",
+    "clear_filter": "Clear filter",
+    "delete_all": "Delete all",
+    "receipt": "Receipt",
+    "saved": "Saved",
+    "copy": "Copy",
+    "reset": "Reset",
+    "duplicate": "Duplicate",
+    "new_policy": "Create New Policy"
+  },
+  "common": {
+    "loading": "Загрузка…",
+    "saving": "Сохранение…",
+    "none": "Нет",
+    "unknown": "Неизвестно",
+    "enabled": "Включено",
+    "disabled": "Отключено",
+    "arrow": "→"
+  },
+  "empty": {
+    "title": "Nothing here yet",
+    "desc": "Create or connect something to get started."
+  },
+  "export": {
+    "file_type": "Select File Type",
+    "choose_location": "Select Save Location",
+    "csv": "Comma Separated File",
+    "tsv": "Tab Separated File",
+    "json": "JSON File",
+    "txt": "Text File"
+  },
+  "modal": {
+    "confirm_title": "Are you sure?",
+    "confirm_message": "Please confirm this action."
+  },
+  "dashboard": {
+    "title": "Панель",
+    "subtitle": "Overview of operations and recent activity.",
+    "activity_title": "Recent activity",
+    "activity": {
+      "progress": "Progress",
+      "run_state": "Run state"
+    }
+  },
+  "jobs": {
+    "title": "Задачи",
+    "view_runs": "Запуски",
+    "empty_title": "No jobs yet.",
+    "empty_body": "Create a job to sync between endpoints using a policy.",
+    "edit_title": "Edit Job",
+    "new": {
+      "title": "Create Job"
+    },
+    "headers": {
+      "name": "Name",
+      "endpoints": "Конечные точки",
+      "policy": "Policy",
+      "enabled": "Включено",
+      "created": "Created",
+      "actions": "Actions"
+    },
+    "table": {
+      "name": "Name",
+      "source_dest": "Source → Destination",
+      "policy": "Policy",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "fields": {
+      "name": "Name",
+      "description": "Description",
+      "source_endpoint": "Source endpoint",
+      "destination_endpoint": "Destination endpoint",
+      "policy": "Policy"
+    },
+    "placeholders": {
+      "name": "e.g. Nightly backup",
+      "description_optional": "Optional"
+    },
+    "steps": {
+      "basics": "Basics",
+      "endpoints": "Конечные точки",
+      "policy": "Policy",
+      "done": "Done"
+    },
+    "policy": {
+      "none": "Нет",
+      "id": "ID:",
+      "mode": "Mode:",
+      "checksum": "Checksum:",
+      "unknown": "Неизвестно"
+    },
+    "status": {
+      "enabled": "Включено",
+      "disabled": "Отключено"
+    },
+    "select_source": "Select source…",
+    "select_destination": "Select destination…",
+    "use_existing_policy": "Use existing policy",
+    "created_title": "Job created.",
+    "created_body": "You can now run it from the Jobs page.",
+    "delete_title": "Delete job?",
+    "delete_message": "This will delete job “{name}”. This cannot be undone.",
+    "run_failed_alert": "Failed to run job: {message}",
+    "card": {
+      "source_label": "Source",
+      "destination_label": "Destination",
+      "dest_label": "Target",
+      "policy_label": "Policy",
+      "policy_mode": "Mode",
+      "policy_checksum": "Checksum"
+    }
+  },
+  "endpoints": {
+    "title": "Конечные точки",
+    "create": "Add Endpoint",
+    "empty_title": "No endpoints yet.",
+    "empty_body": "Create endpoints to define source and destination locations for jobs.",
+    "new": {
+      "title": "Add Endpoint"
+    },
+    "headers": {
+      "name": "Name",
+      "kind": "Kind",
+      "uri": "URI",
+      "created": "Created",
+      "actions": "Actions"
+    },
+    "form": {
+      "name": "Endpoint name",
+      "name_ph": "e.g. Vault S3, Home NAS, Local Workspace",
+      "kind": "Type",
+      "uri": "URI",
+      "uri_ph": "e.g. file:///D:/data or s3://bucket/prefix",
+      "uri_help": "Use a URI appropriate for the selected endpoint type.",
+      "name_label": "Endpoint name",
+      "name_placeholder": "e.g. Vault S3, Home NAS, Local Workspace",
+      "type_label": "Type",
+      "configuration_label": "Configuration",
+      "secret_hint": "Secrets are stored locally and never written to logs."
+    },
+    "kinds": {
+      "local": "Local (file://)",
+      "s3": "S3 (s3://)",
+      "sftp": "SFTP (sftp://)",
+      "http": "HTTP(S)"
+    },
+    "delete_title": "Delete endpoint?",
+    "delete_message": "This will delete endpoint “{name}”. This cannot be undone.",
+    "create_endpoint": "Create Endpoint",
+    "save_changes": "Save changes",
+    "name_required": "Endpoint name is required.",
+    "loading": "Загрузка…",
+    "name_placeholder": "e.g. Vault S3, Home NAS, Local Workspace",
+    "rename_edit": "Rename",
+    "delete_hint": "Remove this endpoint. This cannot be undone.",
+    "browse": "Browse…",
+    "local_prefix": "Local path",
+    "add_local": "Add Local",
+    "kind": {
+      "local": "Local (file://)",
+      "s3": "S3 (s3://)",
+      "sftp": "SFTP (sftp://)",
+      "scp": "SCP (scp://)",
+      "ftp": "FTP (ftp://)",
+      "ftps": "FTPS (ftps://)",
+      "webdav": "WebDAV (webdav://)",
+      "https": "HTTP(S)",
+      "gdrive": "Google Drive",
+      "dropbox": "Dropbox",
+      "gcs": "Google Cloud Storage",
+      "azure_blob": "Azure Blob Storage"
+    }
+  },
+  "policies": {
+    "title": "Политики",
+    "create": "Create Policy",
+    "empty_title": "No policies yet.",
+    "empty_body": "Policies define how data is scanned, compared, and verified.",
+    "new": {
+      "title": "Create Policy"
+    },
+    "headers": {
+      "name": "Name",
+      "mode": "Mode",
+      "created": "Created",
+      "actions": "Actions"
+    },
+    "form": {
+      "name": "Policy name",
+      "name_ph": "e.g. Mirror + Verify, Fast Sync",
+      "mode": "Mode",
+      "mode_help": "Choose how Nodus compares, transfers, and verifies objects."
+    },
+    "modes": {
+      "sync": "Sync",
+      "mirror": "Mirror",
+      "dry_run": "Dry run (no writes)",
+      "one_way": "One-way",
+      "bidirectional": "Bidirectional"
+    },
+    "checksum": {
+      "blake3": "BLAKE3"
+    },
+    "new_policy_option": "Create new policy",
+    "new_policy_name": "New Policy",
+    "selected_not_found": "Selected policy not found.",
+    "unnamed": "Unnamed",
+    "name_label": "Name",
+    "name_placeholder": "Policy name",
+    "mode_label": "Mode",
+    "checksum_label": "Checksum",
+    "trash_on_delete": "Trash on delete",
+    "keep_on_source_delete": "Keep when source deletes",
+    "include_globs": "Include globs",
+    "exclude_globs": "Exclude globs",
+    "include_placeholder": "e.g. **/*",
+    "exclude_placeholder": "e.g. node_modules/**, .git/**",
+    "delete_title": "Delete policy?",
+    "delete_message": "This will delete policy “{name}”. This cannot be undone."
+  },
+  "scan": {
+    "title": "Сканирование",
+    "empty_title": "No scans yet.",
+    "empty_body": "Run a scan to populate object inventory.",
+    "unknown_job": "Unknown Job",
+    "labels": {
+      "scan_id": "Scan ID",
+      "job_id": "Job ID",
+      "objects": "Objects",
+      "size": "Size",
+      "scanned": "Scanned"
+    },
+    "objects_region": "Objects for scan {id}",
+    "no_objects": "No objects for this scan.",
+    "table": {
+      "object_name": "Object Name",
+      "object_type": "Object Type",
+      "size": "Size"
+    },
+    "export": {
+      "scan_label": "Scan ID",
+      "file_type": "Select Export File Type"
+    },
+    "clear_title": "Clear all scans?",
+    "clear_message": "This will remove all scan history entries. This cannot be undone.",
+    "delete_title": "Delete scan?",
+    "delete_message": "This will remove scan {id}.",
+    "delete_message_generic": "This will remove the scan."
+  },
+  "runs": {
+    "title": "Запуски",
+    "empty_title": "No runs yet.",
+    "empty_body": "Once jobs execute, you'll see their run history here.",
+    "headers": {
+      "run_id": "Run ID",
+      "job": "Job",
+      "job_name": "Job Name",
+      "endpoints": "Конечные точки",
+      "status": "Status",
+      "checksum": "Checksum",
+      "started": "Started",
+      "finished": "Finished",
+      "actions": "Actions"
+    },
+    "checksum": {
+      "not_generated": "Not generated",
+      "verified": "Verified",
+      "unverified": "Unverified",
+      "partial": "Partial"
+    },
+    "export": {
+      "run_label": "Run ID",
+      "file_type": "Select Export File Type",
+      "all_title": "Export All Data",
+      "single_title": "Export Run"
+    },
+    "clear_title": "Clear all runs?",
+    "clear_message": "This will remove all run history and receipts. This cannot be undone.",
+    "delete_title": "Delete run?",
+    "delete_message": "This will remove run",
+    "delete_message_generic": "This will remove the run."
+  },
+  "validation": {
+    "required": "{field} is required."
+  },
+  "receipts": {
+    "title": "Receipts",
+    "run_filter": "Run: {id}",
+    "search_placeholder": "Search receipts…",
+    "created": "Created",
+    "merkle_root": "Merkle root",
+    "manifest": "Manifest",
+    "status": "Status",
+    "actions": "Actions",
+    "verified": "Verified",
+    "unverified": "Unverified",
+    "partial": "Partial",
+    "unknown": "Неизвестно",
+    "detail": {
+      "title": "Receipt details",
+      "id": "Receipt ID",
+      "merkle_root": "Merkle root",
+      "manifest": "Manifest",
+      "manifest_path": "Manifest path",
+      "reverify": "Re-verify",
+      "pack_capsule": "Pack capsule",
+      "saved": "Saved at",
+      "manifest_files": "Manifest files",
+      "name": "Name",
+      "path": "Path",
+      "mime": "MIME",
+      "modified": "Modified",
+      "size": "Size",
+      "chunks": "Chunks"
+    }
+  },
+  "capsules": {
+    "title": "Капсулы",
+    "headers": {
+      "created": "Created",
+      "job": "Job",
+      "run": "Запустить",
+      "merkle": "Merkle",
+      "manifest": "Manifest",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "verified": "Verified",
+    "unverified": "Unverified",
+    "partial": "Partial",
+    "unknown": "Неизвестно",
+    "pack": "Pack",
+    "delete_title": "Delete capsule?",
+    "delete_message": "This will delete capsule {id}. This cannot be undone.",
+    "delete_all_title": "Delete all capsules?",
+    "delete_all_message": "This will delete all capsules. This cannot be undone.",
+    "empty_title": "No capsules yet.",
+    "empty_body": "Pack a capsule from a verified receipt to see it here.",
+    "packing": "Packing…",
+    "clear_title": "Delete all capsules?",
+    "clear_message": "This will delete all capsules. This cannot be undone.",
+    "pack_tauri_only": "Packing is only available in the Tauri desktop app.",
+    "save_title": "Save capsule",
+    "file_type": "Nodus Capsule"
+  },
+  "logs": {
+    "title": "Журналы",
+    "empty": "No logs yet.",
+    "filter_placeholder": "Filter logs…",
+    "filter_aria": "Filter logs",
+    "table_aria": "Logs table",
+    "clear_all": "Clear all",
+    "clear_title": "Clear all logs?",
+    "clear_message": "This will remove all logs. This cannot be undone.",
+    "level": {
+      "info": "Info",
+      "warn": "Warning",
+      "error": "Error",
+      "debug": "Debug",
+      "trace": "Trace"
+    },
+    "reset": "Reset"
+  },
+  "footer": {
+    "tagline": "Безопасно. Проверяемо. Детерминировано.",
+    "copyright": "© 2026 Nodus"
+  },
+  "settings": {
+    "title": "Настройки",
+    "appearance": {
+      "title": "Appearance",
+      "theme_label": "Theme",
+      "theme_dark": "Dark",
+      "hint_dark": "Dark theme for low-light environments"
+    },
+    "language": {
+      "title": "Language",
+      "label": "Language",
+      "help": "Select the application language"
+    },
+    "layout": {
+      "title": "Layout",
+      "keep_sidebar_open": "Keep sidebar open"
+    },
+    "diagnostics": {
+      "title": "Diagnostics",
+      "app_version": "App version",
+      "status": "Status",
+      "online": "Online",
+      "offline": "Offline"
+    },
+    "logs": {
+      "title": "Журналы",
+      "clear_all": "Clear all logs"
+    }
+  }
+}
