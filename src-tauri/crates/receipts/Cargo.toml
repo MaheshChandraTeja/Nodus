@@ -1,0 +1,24 @@
+[package]
+name = "nodus-receipts"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "nodus_receipts"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+tokio = { workspace = true }
+nodus-crypto = { path = "../crypto" }
+nodus-db = { path = "../db" }
+log = { workspace = true }
+dirs-next = { workspace = true }
+uuid = { workspace = true }
+
+sqlx = { workspace = true }

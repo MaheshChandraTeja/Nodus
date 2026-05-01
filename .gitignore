@@ -43,7 +43,7 @@ node_modules/
 
 # Logs and diagnostics
 *.log
-logs/
+/logs/
 npm-debug.log*
 pnpm-debug.log*
 yarn-debug.log*
@@ -71,6 +71,7 @@ playwright/.cache/
 # Rust and Tauri artifacts
 target/
 src-tauri/target/
+release/
 **/*.rs.bk
 src-tauri/gen/android/.cxx/
 src-tauri/gen/android/.gradle/
@@ -82,11 +83,11 @@ src-tauri/.cargo/registry/
 src-tauri/.cargo/git/
 
 # Local runtime data created by Nodus
-Nodus/
+/Nodus/
 nodus.sqlite
 nodus.kv
 audit.db
-receipts/
+/receipts/
 *.ndc
 
 # Docker integration data mounts

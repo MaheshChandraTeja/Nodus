@@ -6,30 +6,34 @@
 
   let items: Item[] = [];
 
+  function prepend(item: Item) {
+    items = [item, ...items].slice(0, 200);
+  }
+
   (async () => {
     await Events.onJobLog((e) => {
       const level = String(e.level ?? '').toUpperCase();
       const prefix = level ? `${level}: ` : '';
-      items = [{ ts: e.ts, kind: 'log', text: `${prefix}${e.message ?? ''}` }, ...items].slice(0, 200);
+      prepend({ ts: e.ts, kind: 'log', text: `${prefix}${e.message ?? ''}` });
     });
     await Events.onJobState((e) => {
       const runId = e.runId ?? '';
       const state = e.state ?? '';
-      items = [{
+      prepend({
         ts: e.ts ?? new Date().toISOString(),
         kind: 'state',
         text: $t('dashboard.activity.run_state', { values: { run_id: runId, state } })
-      }, ...items].slice(0, 200);
+      });
     });
     await Events.onJobProgress((e) => {
       if (!e.stage) return;
       const done = e.filesDone ?? 0;
       const total = e.filesTotal ?? 0;
-      items = [{
+      prepend({
         ts: e.ts ?? new Date().toISOString(),
         kind: 'progress',
         text: $t('dashboard.activity.progress', { values: { stage: e.stage, done, total } })
-      }, ...items].slice(0, 200);
+      });
     });
   })();
 </script>
@@ -52,5 +56,4 @@
   .row { display:grid; grid-template-columns: 110px 80px 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px dotted rgba(255,255,255,.06); }
   .ts { font-variant-numeric: tabular-nums; opacity:.8; }
   .kind { text-transform: uppercase; letter-spacing: .5px; opacity:.8; }
-  .text { }
 </style>

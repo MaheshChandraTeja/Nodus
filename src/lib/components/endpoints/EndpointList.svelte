@@ -131,7 +131,7 @@
                   <Folder size={16} />
                   <span class="mono">{prettyPath(draft.config?.path ?? '')}</span>
                   <button class="button is-small is-light ml-2" type="button" on:click={chooseLocalPath}>{$t('endpoints.browse')}</button>
-                  <button class="button is-small is-light" type="button" on:click={() => copy(draft.config?.path ?? '')}>
+                  <button class="button is-small is-light" type="button" on:click={() => copy(draft?.config?.path ?? '')}>
                     <Clipboard size={14} class="mr-1" /> {$t('actions.copy')}
                   </button>
                 </div>
@@ -197,7 +197,7 @@
 
 {#if toDelete}
   <div class="modal is-active">
-    <div class="modal-background" on:click={closeDelete}></div>
+    <button class="modal-background" type="button" aria-label={$t('actions.close')} on:click={closeDelete}></button>
     <div class="modal-card">
       <header class="modal-card-head">
         <p class="modal-card-title">{$t('endpoints.delete_title')}</p>

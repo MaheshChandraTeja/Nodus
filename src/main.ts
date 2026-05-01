@@ -8,19 +8,10 @@ import { Logging, isTauri } from '@/lib/api/tauri';
 
 (window as any).__setLocale = setLocaleSafe;
 
-
-try {
-  await setupI18n();
-} catch (e) {
-  console.warn('[Nodus] i18n setup failed, continuing anyway:', e);
-}
-
-
 const html = document.documentElement;
 if ((window as any).__TAURI_INTERNALS__ || (window as any).__TAURI__) {
   html.classList.add('is-tauri');
 }
-
 
 window.addEventListener('error', (e) => {
   console.error('[Nodus] Uncaught error:', e.message);
@@ -48,8 +39,20 @@ window.addEventListener('unhandledrejection', (e) => {
   }
 });
 
-const app = new App({
-  target: document.getElementById('app')!
-});
+let app: App;
 
-export default app;
+async function bootstrap() {
+  try {
+    await setupI18n();
+  } catch (e) {
+    console.warn('[Nodus] i18n setup failed, continuing anyway:', e);
+  }
+
+  app = new App({
+    target: document.getElementById('app')!
+  });
+}
+
+void bootstrap();
+
+export default app!;

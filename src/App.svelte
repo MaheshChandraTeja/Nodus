@@ -3,7 +3,7 @@
   import Topbar from '@/lib/components/layout/Topbar.svelte';
   import Sidebar from '@/lib/components/layout/Sidebar.svelte';
   import Footer from '@/lib/components/layout/Footer.svelte';
-  import { routes, titleForPath } from '@/lib/router';
+  import { routes } from '@/lib/router';
   import { runtime } from '@/lib/runtime';
   import { t } from 'svelte-i18n';
 
